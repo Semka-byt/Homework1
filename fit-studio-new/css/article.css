@@ -62,6 +62,9 @@ article {
   left: -350px;
   top: 100px;
 }
+.decor-wrapper-2{
+  margin-bottom: 40px;
+}
 .decor-wrapper-2::before {
   right: -350px;
   bottom: 136px;
@@ -86,11 +89,11 @@ article {
   color: #3595ed;
 }
 .bones {
-  margin-bottom: 0;
+  margin-bottom: 40px;
   margin-top: 80px;
 }
 .video {
-  margin-bottom: 40px;
+  margin-bottom: 0px;
 }
 .button-play {
   position: absolute;
